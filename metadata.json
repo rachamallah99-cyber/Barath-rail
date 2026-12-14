@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Rail Odyssey",
+  "description": "Immersive landscape Indian railway & tourism simulation prototype featuring the Hassan to Bengaluru vertical slice, explorable sleeper coach, simulated IRCTC-style booking, interactive India rail map, and destination exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
